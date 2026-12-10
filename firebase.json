@@ -49,6 +49,26 @@
         "regex": "^/tr/konaklama/?$",
         "destination": "/tr/ulasim/#alojamiento",
         "type": 301
+      },
+      {
+        "regex": "^/preboda/?$",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "regex": "^/ca/preboda/?$",
+        "destination": "/ca/",
+        "type": 301
+      },
+      {
+        "regex": "^/en/pre-wedding/?$",
+        "destination": "/en/",
+        "type": 301
+      },
+      {
+        "regex": "^/tr/dugun-oncesi/?$",
+        "destination": "/tr/",
+        "type": 301
       }
     ]
   }

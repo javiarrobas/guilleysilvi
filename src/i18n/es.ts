@@ -43,9 +43,8 @@ export const es = {
     day: 'El gran día',
     transport: 'Transporte y alojamiento',
     santander: 'Santander',
-    preboda: 'Preboda',
     photos: 'Fotos',
-    gift: 'Regalo',
+    gift: 'El regalo',
     faq: 'Preguntas',
     rsvp: 'Confirmar asistencia',
     quiz: 'El juego',
@@ -53,8 +52,8 @@ export const es = {
   },
   hero: {
     eyebrow: '01 · 05 · 2027 — Santander',
-    tagline: 'Nos vamos a Santander. Y queremos celebrarlo con vosotros.',
-    quizCta: '¿Cuánto sabes de nosotros?',
+    tagline: 'Nos vamos a Santander. Y queremos celebrarlo con vosotros ☺️♥️',
+    quizCta: 'El juego',
     photoAlt: 'Silvia y Guille',
   },
   countdown: {
@@ -70,9 +69,6 @@ export const es = {
     dayEyebrow: 'El gran día',
     dayTitle: 'Así será el 1 de mayo',
     dayCta: 'Ver todos los detalles',
-    quizTitle: '¿Cuánto sabes de nosotros dos?',
-    quizText: 'Un juego rápido con preguntas sobre los novios. Cuatro opciones, un intento y, al final, el ranking.',
-    quizBtn: 'Jugar',
     rsvpEyebrow: '¿Vienes?',
     rsvpTitle: 'Confirma tu asistencia',
     rsvpText:
@@ -81,7 +77,7 @@ export const es = {
   day: {
     eyebrow: 'El gran día',
     title: 'Sábado, 1 de mayo de 2027',
-    lead: 'Misa en el Santuario de Latas y celebración en La Huerta de Cubas, a un cuarto de hora de Santander. Este es el recorrido del día.',
+    lead: 'Este será el recorrido del día.',
     note: 'Los horarios pueden sufrir pequeños cambios. Confirmaremos toda la información definitiva cuando se acerque la boda.',
     mapCta: 'Ver ubicaciones y transporte',
   },
@@ -142,14 +138,6 @@ export const es = {
     title: 'Nuestros sitios de siempre',
     lead: 'Para los que venís de fuera: dónde comemos y bebemos cuando estamos en Santander. Foto, nombre y por qué.',
     favouriteOf: 'El favorito de {name}',
-  },
-  preboda: {
-    eyebrow: 'La previa',
-    title: 'El viernes empezamos a calentar motores',
-    text: ['La preboda será una quedada informal para empezar el finde todos juntos.', 'Estamos terminando de decidir el sitio y os lo confirmaremos muy pronto.'],
-    formNote: 'En el formulario de confirmación podéis decirnos si contáis con venir a la preboda.',
-    when: 'Viernes, 30 de abril de 2027',
-    where: 'Santander · lugar por confirmar',
   },
   photos: {
     eyebrow: 'Fotos',
@@ -284,6 +272,8 @@ export const es = {
     eyebrow: 'Regalo',
     title: 'Un detalle',
     text: 'Nuestro mayor regalo es tu presencia. Sin embargo, si quieres tener un detalle con nosotros, puedes ayudarnos con el viaje de novios y nuestra nueva vida juntos.',
+    /** Frase discreta con el IBAN al final de la portada. */
+    homeLine: 'Si quieres tener un detalle con nosotros:',
     copy: 'Copiar',
     copied: '¡Copiado!',
     copyFail: 'Mantén pulsado el número para copiarlo',
@@ -300,7 +290,6 @@ export const es = {
     text: 'No encontramos lo que buscabas. Prueba desde el inicio.',
   },
   footer: {
-    tagline: '¡Nos vamos a Santander!',
     top: 'Volver arriba',
   },
 };

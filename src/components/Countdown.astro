@@ -58,11 +58,17 @@ const units = [
 </div>
 
 <style>
+  /* Centrada y algo más pequeña que el nombre de los novios (petición de los novios). */
+  .countdown {
+    text-align: center;
+  }
+
   .countdown__units {
     display: flex;
+    justify-content: center;
     align-items: flex-start;
-    gap: clamp(0.35rem, 2vw, 0.9rem);
-    margin-top: 0.6rem;
+    gap: clamp(0.3rem, 1.6vw, 0.75rem);
+    margin-top: 0.5rem;
   }
 
   .countdown__unit {
@@ -75,7 +81,7 @@ const units = [
   .countdown__num,
   .countdown__sep {
     font-family: var(--font-display);
-    font-size: clamp(2.25rem, 10vw, 3.75rem);
+    font-size: clamp(1.875rem, 8vw, 2.875rem);
     line-height: 1;
     letter-spacing: -0.01em;
     color: var(--ink);

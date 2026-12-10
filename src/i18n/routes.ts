@@ -7,7 +7,6 @@ export const pageKeys = [
   'day',
   'transport',
   'santander',
-  'preboda',
   'photos',
   'gift',
   'faq',
@@ -17,8 +16,11 @@ export const pageKeys = [
 ] as const;
 export type PageKey = (typeof pageKeys)[number];
 
-/** Páginas del menú a pantalla completa (móvil): caben todas. */
-export const navKeys: PageKey[] = ['day', 'transport', 'santander', 'preboda', 'photos', 'gift', 'quiz', 'faq'];
+/** Páginas del menú a pantalla completa (móvil): caben todas. El regalo, el cuarto (petición de los novios). */
+export const navKeys: PageKey[] = ['day', 'transport', 'santander', 'gift', 'photos', 'quiz', 'faq'];
+
+/** Emoji que acompaña a una sección en el menú desplegable (móvil). */
+export const menuEmoji: Partial<Record<PageKey, string>> = { gift: '🎁' };
 
 /**
  * Barra de navegación de escritorio: todo menos las preguntas frecuentes, que no caben;
@@ -36,7 +38,6 @@ export const slugs: Record<Locale, Record<PageKey, string>> = {
     day: '/el-gran-dia/',
     transport: '/transporte/',
     santander: '/santander/',
-    preboda: '/preboda/',
     photos: '/fotos/',
     gift: '/regalo/',
     faq: '/preguntas/',
@@ -49,7 +50,6 @@ export const slugs: Record<Locale, Record<PageKey, string>> = {
     day: '/ca/el-gran-dia/',
     transport: '/ca/transport/',
     santander: '/ca/santander/',
-    preboda: '/ca/preboda/',
     photos: '/ca/fotos/',
     gift: '/ca/regal/',
     faq: '/ca/preguntes/',
@@ -62,7 +62,6 @@ export const slugs: Record<Locale, Record<PageKey, string>> = {
     day: '/en/the-big-day/',
     transport: '/en/getting-there/',
     santander: '/en/santander/',
-    preboda: '/en/pre-wedding/',
     photos: '/en/photos/',
     gift: '/en/gift/',
     faq: '/en/faq/',
@@ -76,7 +75,6 @@ export const slugs: Record<Locale, Record<PageKey, string>> = {
     day: '/tr/buyuk-gun/',
     transport: '/tr/ulasim/',
     santander: '/tr/santander/',
-    preboda: '/tr/dugun-oncesi/',
     photos: '/tr/fotograflar/',
     gift: '/tr/hediye/',
     faq: '/tr/sss/',

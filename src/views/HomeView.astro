@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import Base from '@/layouts/Base.astro';
 import Countdown from '@/components/Countdown.astro';
+import GiftCard from '@/components/GiftCard.astro';
 import Icon from '@/components/Icon.astro';
 import SectionHead from '@/components/SectionHead.astro';
 import Timeline from '@/components/Timeline.astro';
@@ -15,7 +16,7 @@ const t = getDictionary(locale);
 ---
 
 <Base page="home">
-  <!-- Portada: nombres y fecha, la foto enseguida y, debajo, la cuenta atrás y las dos acciones -->
+  <!-- Portada: nombres y fecha, la foto, la frase justo debajo y, después, la cuenta atrás y las dos acciones -->
   <section class="hero">
     <div class="container hero__grid">
       <div class="hero__head reveal">
@@ -45,18 +46,19 @@ const t = getDictionary(locale);
         }
       </figure>
 
+      <!-- En una sola línea: el tamaño se ajusta al ancho disponible según la longitud de la frase -->
+      <div class="hero__tag reveal reveal--3">
+        <p class="hero__tagline" style={`--len: ${[...t.hero.tagline].length}`}>{t.hero.tagline}</p>
+      </div>
+
       <div class="hero__body reveal reveal--3">
-        <p class="hero__tagline">
-          <Icon name="compassN" class="hero__compass" />
-          <span>{t.hero.tagline}</span>
-        </p>
         <Countdown class="hero__countdown" />
         <div class="hero__cta">
           <a class="btn btn--accent btn--lg hero__rsvp" href={href(locale, 'rsvp')}>
             <Icon name="mail" />
             {t.common.rsvp}
           </a>
-          <a class="btn btn--ghost hero__quiz" href={href(locale, 'quiz')}>
+          <a class="btn btn--sun btn--lg hero__quiz" href={href(locale, 'quiz')}>
             <Icon name="target" />
             {t.hero.quizCta}
           </a>
@@ -79,23 +81,6 @@ const t = getDictionary(locale);
     </div>
   </section>
 
-  <!-- El juego -->
-  <section class="section section--flush-top">
-    <div class="container">
-      <div class="game">
-        <span class="game__mark" aria-hidden="true"><Icon name="target" /></span>
-        <div class="game__text">
-          <h2 class="title-lg">{t.home.quizTitle}</h2>
-          <p class="game__lead">{t.home.quizText}</p>
-        </div>
-        <div class="game__actions">
-          <a class="btn btn--primary" href={href(locale, 'quiz')}>{t.home.quizBtn}<Icon name="arrowRight" /></a>
-          <a class="arrow-link" href={href(locale, 'ranking')}>{t.nav.ranking}<Icon name="arrowRight" /></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Confirmar asistencia: recuadro propio y destacado al final de la portada -->
   <section class="section section--flush-top" aria-labelledby="home-rsvp-title">
     <div class="container">
@@ -107,6 +92,7 @@ const t = getDictionary(locale);
         <a class="btn btn--accent btn--lg rsvp-box__btn" href={href(locale, 'rsvp')}>{t.common.rsvp}<Icon name="arrowRight" /></a>
         <Icon name="waves" class="rsvp-box__mark" />
       </div>
+      <GiftCard variant="line" class="home-gift" />
     </div>
   </section>
 </Base>
@@ -174,34 +160,31 @@ const t = getDictionary(locale);
     object-fit: cover;
   }
 
+  /* La frase en una línea: --len es su número de caracteres y 0.39em el ancho medio (medido) de
+     un carácter en Instrument Serif. Nunca por debajo de 14 px: en móviles muy estrechos (320 px)
+     se parte en dos líneas equilibradas antes que hacerse ilegible. */
+  .hero__tag {
+    container-type: inline-size;
+  }
+
   .hero__tagline {
-    display: flex;
-    gap: 0.6rem;
-    align-items: flex-start;
-    max-width: 26ch;
     font-family: var(--font-display);
-    font-size: clamp(1.375rem, 5vw, 1.875rem);
-    line-height: 1.15;
-    letter-spacing: -0.01em;
+    font-size: max(0.875rem, min(1.625rem, 100cqi / (var(--len) * 0.39)));
+    line-height: 1.25;
+    letter-spacing: -0.005em;
+    text-align: center;
+    text-wrap: balance;
   }
 
-  .hero__tagline :global(.hero__compass) {
-    width: 1.5em;
-    height: 1.5em;
-    margin-top: -0.1em;
-    color: var(--sea);
-    stroke-width: 1.5;
-  }
-
-  .hero__countdown {
-    margin-top: 1.5rem;
+  .hero__body :global(.hero__countdown) {
+    margin-top: 0.25rem;
   }
 
   .hero__cta {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
-    margin-top: 1.25rem;
+    margin-top: 1.5rem;
   }
 
   @media (min-width: 40em) {
@@ -213,6 +196,7 @@ const t = getDictionary(locale);
       flex-direction: row;
       flex-wrap: wrap;
       align-items: center;
+      justify-content: center;
     }
   }
 
@@ -222,7 +206,8 @@ const t = getDictionary(locale);
       grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
       grid-template-areas:
         'head media'
-        'body media';
+        'body media'
+        'body tag';
       column-gap: clamp(2rem, 6vw, 5rem);
       row-gap: 1.5rem;
       align-items: center;
@@ -245,6 +230,9 @@ const t = getDictionary(locale);
     .hero__body {
       grid-area: body;
       align-self: start;
+    }
+    .hero__tag {
+      grid-area: tag;
     }
     .hero__media {
       grid-area: media;
@@ -269,55 +257,6 @@ const t = getDictionary(locale);
 
   .day__cta {
     margin-top: 1.25rem;
-  }
-
-  /* ---------- El juego ---------- */
-  .game {
-    display: flex;
-    flex-direction: column;
-    gap: 1.25rem;
-    padding: clamp(1.5rem, 5vw, 2.5rem);
-    border-radius: var(--radius-lg);
-    background: linear-gradient(135deg, var(--sun-2), var(--coral-2));
-  }
-
-  .game__mark {
-    display: grid;
-    place-items: center;
-    flex: none;
-    width: 3.25rem;
-    height: 3.25rem;
-    border-radius: 50%;
-    background: var(--white);
-    color: var(--coral-dark);
-  }
-
-  .game__mark :global(.icon) {
-    width: 1.6rem;
-    height: 1.6rem;
-  }
-
-  .game__lead {
-    margin-top: 0.75rem;
-    max-width: 48ch;
-    color: var(--ink-2);
-  }
-
-  .game__actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 1rem 1.5rem;
-  }
-
-  @media (min-width: 48em) {
-    .game {
-      flex-direction: row;
-      align-items: center;
-    }
-    .game__text {
-      flex: 1;
-    }
   }
 
   /* ---------- Confirmar asistencia ---------- */
@@ -370,6 +309,10 @@ const t = getDictionary(locale);
   .rsvp-box__btn {
     margin-top: 1.75rem;
     box-shadow: 0 10px 28px rgba(22, 35, 43, 0.25);
+  }
+
+  :global(.home-gift) {
+    margin-top: clamp(1.5rem, 4vw, 2.25rem);
   }
 
   .rsvp-box :global(.rsvp-box__mark) {

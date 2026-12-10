@@ -14,7 +14,6 @@ const routes: Record<string, string> = {
   transporte: '/transporte/',
   regalo: '/regalo/',
   santander: '/santander/',
-  preboda: '/preboda/',
   fotos: '/fotos/',
   preguntas: '/preguntas/',
   confirmar: '/confirmar/',
@@ -35,10 +34,10 @@ test.describe('capturas', () => {
     test(name, async ({ page }, info) => {
       mkdirSync(dir, { recursive: true });
       await page.goto(path);
-      const map = page.locator('.venue-map');
+      const map = page.locator('.venue-map').first();
       if (await map.count()) {
         await map.scrollIntoViewIfNeeded();
-        await page.locator('.venue-map.is-ready').waitFor();
+        await page.locator('.venue-map.is-ready').first().waitFor();
         await page.locator('.leaflet-tile-loaded').first().waitFor({ timeout: 15_000 }).catch(() => {});
         await page.waitForTimeout(800);
       }

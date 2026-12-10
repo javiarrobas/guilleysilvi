@@ -108,7 +108,6 @@ const allFaq: FaqItem[] = [
       tr: "Evet: 30 Nisan Cuma, hafta sonuna hep birlikte başlamak için Santander'da gayriresmi bir buluşma. Yeri belirlemek üzereyiz ve çok yakında bildireceğiz.",
     },
     topic: 'preboda',
-    links: [{ page: 'preboda', label: { es: 'Ver la previa', ca: 'Veure la prèvia', en: 'See the pre-wedding', tr: 'Düğün öncesini gör' } }],
   },
   {
     id: 'vuelta-antes',

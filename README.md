@@ -42,7 +42,7 @@ Capturas de todas las páginas para revisar el diseño: `SCREENSHOTS=1 npm run t
 | Conexión con Firebase (formulario, juego)  | `src/firebase.config.json`            |
 | Preguntas del juego / clave de respuestas  | `src/data/quiz.json` / `quiz.answers.json` (local) |
 | Textos de la interfaz (menú, títulos…)     | `src/i18n/es.ts`, `ca.ts`, `en.ts`, `tr.ts` |
-| Horarios del gran día                      | `src/data/schedule.ts`                |
+| Horarios del gran día (detalle y resumen de la portada) | `src/data/schedule.ts` (`schedule`, `scheduleSummary`) |
 | Los tres puntos del mapa (coordenadas, direcciones) y la zona recomendada | `src/data/locations.ts` |
 | Alojamientos                               | `src/data/accommodations.ts`          |
 | Guía «Nuestro Santander»                   | `src/data/santander.ts`               |

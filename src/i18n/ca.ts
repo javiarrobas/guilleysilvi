@@ -43,9 +43,8 @@ export const ca: Dictionary = {
     day: 'El gran dia',
     transport: 'Transport i allotjament',
     santander: 'Santander',
-    preboda: 'Preboda',
     photos: 'Fotos',
-    gift: 'Regal',
+    gift: 'El regal',
     faq: 'Preguntes',
     rsvp: 'Confirmar assistència',
     quiz: 'El joc',
@@ -53,8 +52,8 @@ export const ca: Dictionary = {
   },
   hero: {
     eyebrow: '01 · 05 · 2027 — Santander',
-    tagline: "Ens n'anem a Santander. I volem celebrar-ho amb vosaltres.",
-    quizCta: 'Quant saps de nosaltres?',
+    tagline: "Ens n'anem a Santander. I volem celebrar-ho amb vosaltres ☺️♥️",
+    quizCta: 'El joc',
     photoAlt: 'La Silvia i el Guille',
   },
   countdown: {
@@ -70,9 +69,6 @@ export const ca: Dictionary = {
     dayEyebrow: 'El gran dia',
     dayTitle: "Així serà l'1 de maig",
     dayCta: 'Veure tots els detalls',
-    quizTitle: 'Quant saps de nosaltres dos?',
-    quizText: 'Un joc ràpid amb preguntes sobre els nuvis. Quatre opcions, un intent i, al final, el rànquing.',
-    quizBtn: 'Jugar',
     rsvpEyebrow: 'Vens?',
     rsvpTitle: 'Confirma la teva assistència',
     rsvpText:
@@ -81,7 +77,7 @@ export const ca: Dictionary = {
   day: {
     eyebrow: 'El gran dia',
     title: 'Dissabte, 1 de maig de 2027',
-    lead: "Missa al Santuari de Latas i celebració a La Huerta de Cubas, a un quart d'hora de Santander. Aquest és el recorregut del dia.",
+    lead: 'Aquest serà el recorregut del dia.',
     note: "Els horaris poden patir petits canvis. Confirmarem tota la informació definitiva quan s'acosti el casament.",
     mapCta: 'Veure ubicacions i transport',
   },
@@ -142,14 +138,6 @@ export const ca: Dictionary = {
     title: 'Els nostres llocs de sempre',
     lead: 'Per als que veniu de fora: on mengem i bevem quan som a Santander. Foto, nom i per què.',
     favouriteOf: 'El preferit de {name}',
-  },
-  preboda: {
-    eyebrow: 'La prèvia',
-    title: 'El divendres comencem a escalfar motors',
-    text: ['La preboda serà una trobada informal per començar el cap de setmana tots junts.', 'Estem acabant de decidir el lloc i us ho confirmarem molt aviat.'],
-    formNote: 'Al formulari de confirmació podeu dir-nos si compteu venir a la preboda.',
-    when: "Divendres, 30 d'abril de 2027",
-    where: 'Santander · lloc per confirmar',
   },
   photos: {
     eyebrow: 'Fotos',
@@ -284,6 +272,8 @@ export const ca: Dictionary = {
     eyebrow: 'Regal',
     title: 'Un detall',
     text: 'El nostre millor regal és la teva presència. Tot i així, si vols tenir un detall amb nosaltres, pots ajudar-nos amb el viatge de noces i la nostra nova vida junts.',
+    /** Frase discreta con el IBAN al final de la portada. */
+    homeLine: 'Si vols tenir un detall amb nosaltres:',
     copy: 'Copiar',
     copied: 'Copiat!',
     copyFail: 'Mantén premut el número per copiar-lo',
@@ -300,7 +290,6 @@ export const ca: Dictionary = {
     text: "No trobem el que buscaves. Prova des de l'inici.",
   },
   footer: {
-    tagline: "Ens n'anem a Santander!",
     top: 'Tornar a dalt',
   },
 };

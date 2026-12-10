@@ -43,9 +43,8 @@ export const en: Dictionary = {
     day: 'The big day',
     transport: 'Travel & stay',
     santander: 'Santander',
-    preboda: 'Pre-wedding',
     photos: 'Photos',
-    gift: 'Gift',
+    gift: 'The gift',
     faq: 'FAQ',
     rsvp: 'RSVP',
     quiz: 'The quiz',
@@ -53,8 +52,8 @@ export const en: Dictionary = {
   },
   hero: {
     eyebrow: '01 · 05 · 2027 — Santander',
-    tagline: "We're off to Santander. And we'd love to celebrate it with you.",
-    quizCta: 'How well do you know us?',
+    tagline: "We're off to Santander. And we'd love to celebrate it with you ☺️♥️",
+    quizCta: 'The game',
     photoAlt: 'Silvia and Guille',
   },
   countdown: {
@@ -70,9 +69,6 @@ export const en: Dictionary = {
     dayEyebrow: 'The big day',
     dayTitle: 'How 1 May will go',
     dayCta: 'See all the details',
-    quizTitle: 'How well do you know the two of us?',
-    quizText: 'A quick game of questions about the couple. Four options, one attempt and, at the end, the ranking.',
-    quizBtn: 'Play',
     rsvpEyebrow: 'Coming?',
     rsvpTitle: 'Let us know if you can make it',
     rsvpText:
@@ -81,7 +77,7 @@ export const en: Dictionary = {
   day: {
     eyebrow: 'The big day',
     title: 'Saturday, 1 May 2027',
-    lead: 'Ceremony at the Santuario de Latas and celebration at La Huerta de Cubas, fifteen minutes from Santander. Here is how the day goes.',
+    lead: 'This is how the day will go.',
     note: 'Timings may change slightly. We will confirm all the final details closer to the wedding.',
     mapCta: 'See venues and transport',
   },
@@ -142,14 +138,6 @@ export const en: Dictionary = {
     title: 'Our usual places',
     lead: "For those coming from further away: where we eat and drink when we're in Santander. Photo, name and why.",
     favouriteOf: "{name}'s favourite",
-  },
-  preboda: {
-    eyebrow: 'The warm-up',
-    title: 'On Friday we start warming up',
-    text: ['The pre-wedding party will be an informal get-together to start the weekend all together.', "We're finalising the venue and will confirm it very soon."],
-    formNote: 'In the RSVP form you can tell us whether you plan to come to the pre-wedding.',
-    when: 'Friday, 30 April 2027',
-    where: 'Santander · venue to be confirmed',
   },
   photos: {
     eyebrow: 'Photos',
@@ -284,6 +272,8 @@ export const en: Dictionary = {
     eyebrow: 'Gifts',
     title: 'A gift',
     text: 'Having you with us is the greatest gift. But if you would like to give us something, you can help us with our honeymoon and our new life together.',
+    /** Frase discreta con el IBAN al final de la portada. */
+    homeLine: 'If you would like to give us a gift:',
     copy: 'Copy',
     copied: 'Copied!',
     copyFail: 'Press and hold the number to copy it',
@@ -300,7 +290,6 @@ export const en: Dictionary = {
     text: 'We could not find what you were looking for. Try from the home page.',
   },
   footer: {
-    tagline: "We're off to Santander!",
     top: 'Back to top',
   },
 };

@@ -43,7 +43,6 @@ export const tr: Dictionary = {
     day: 'Büyük gün',
     transport: 'Ulaşım ve konaklama',
     santander: 'Santander',
-    preboda: 'Düğün öncesi',
     photos: 'Fotoğraflar',
     gift: 'Hediye',
     faq: 'SSS',
@@ -53,8 +52,8 @@ export const tr: Dictionary = {
   },
   hero: {
     eyebrow: '01 · 05 · 2027 — Santander',
-    tagline: "Santander'a gidiyoruz. Ve bunu sizinle kutlamak istiyoruz.",
-    quizCta: 'Bizi ne kadar tanıyorsun?',
+    tagline: "Santander'a gidiyoruz. Ve bunu sizinle kutlamak istiyoruz ☺️♥️",
+    quizCta: 'Oyun',
     photoAlt: 'Silvia ve Guille',
   },
   countdown: {
@@ -70,9 +69,6 @@ export const tr: Dictionary = {
     dayEyebrow: 'Büyük gün',
     dayTitle: '1 Mayıs nasıl geçecek',
     dayCta: 'Tüm ayrıntıları gör',
-    quizTitle: 'İkimizi ne kadar tanıyorsun?',
-    quizText: 'Çift hakkında hızlı bir soru oyunu. Dört seçenek, tek hak ve sonunda sıralama.',
-    quizBtn: 'Oyna',
     rsvpEyebrow: 'Geliyor musun?',
     rsvpTitle: 'Katılımını bildir',
     rsvpText:
@@ -81,7 +77,7 @@ export const tr: Dictionary = {
   day: {
     eyebrow: 'Büyük gün',
     title: '1 Mayıs 2027 Cumartesi',
-    lead: "Tören Santuario de Latas'ta, kutlama Santander'a on beş dakika uzaklıktaki La Huerta de Cubas'ta. Günün akışı şöyle.",
+    lead: 'Günün akışı böyle olacak.',
     note: 'Saatlerde küçük değişiklikler olabilir. Kesinleşen tüm bilgileri düğün yaklaştığında paylaşacağız.',
     mapCta: 'Mekânları ve ulaşımı gör',
   },
@@ -143,14 +139,6 @@ export const tr: Dictionary = {
     title: 'Her zamanki yerlerimiz',
     lead: "Uzaktan gelenler için: Santander'dayken nerede yiyip içiyoruz. Fotoğraf, isim ve neden.",
     favouriteOf: "{name}'nin favorisi",
-  },
-  preboda: {
-    eyebrow: 'Ön kutlama',
-    title: 'Cuma günü ısınmaya başlıyoruz',
-    text: ['Düğün öncesi parti, hafta sonuna hep birlikte başlamak için gayriresmi bir buluşma olacak.', 'Yeri belirlemek üzereyiz ve çok yakında size bildireceğiz.'],
-    formNote: 'Katılım formunda düğün öncesi buluşmaya gelmeyi düşünüp düşünmediğinizi bize söyleyebilirsiniz.',
-    when: '30 Nisan 2027 Cuma',
-    where: 'Santander · yer daha sonra belli olacak',
   },
   photos: {
     eyebrow: 'Fotoğraflar',
@@ -285,6 +273,8 @@ export const tr: Dictionary = {
     eyebrow: 'Hediye',
     title: 'Bir jest',
     text: 'Bizim için en büyük hediye sizin varlığınız. Yine de bize bir jest yapmak isterseniz, balayımıza ve birlikte başlayacağımız yeni hayatımıza katkıda bulunabilirsiniz.',
+    /** Frase discreta con el IBAN al final de la portada. */
+    homeLine: 'Bize bir jest yapmak isterseniz:',
     copy: 'Kopyala',
     copied: 'Kopyalandı!',
     copyFail: 'Kopyalamak için numaraya basılı tutun',
@@ -301,7 +291,6 @@ export const tr: Dictionary = {
     text: 'Aradığınızı bulamadık. Ana sayfadan deneyin.',
   },
   footer: {
-    tagline: "Santander'a gidiyoruz!",
     top: 'Yukarı dön',
   },
 };

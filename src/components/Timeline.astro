@@ -1,11 +1,14 @@
 ---
 import { getDictionary, getLocale, l } from '@/i18n';
-import { schedule } from '@/data/schedule';
+import { schedule, scheduleSummary } from '@/data/schedule';
 import { locations } from '@/data/locations';
 import Icon from './Icon.astro';
 
 interface Props {
-  /** Versión corta para la portada: sin direcciones ni enlaces a mapas. */
+  /**
+   * Versión corta para la portada: el resumen de los novios (scheduleSummary), solo
+   * hora y título, todo con la misma tipografía.
+   */
   compact?: boolean;
 }
 
@@ -13,11 +16,12 @@ const { compact = false } = Astro.props;
 const locale = getLocale(Astro.currentLocale);
 const t = getDictionary(locale);
 const byId = new Map(locations.map((loc) => [loc.id, loc]));
+const items = compact ? scheduleSummary : schedule;
 ---
 
-<ol class="timeline">
+<ol class:list={['timeline', { 'timeline--compact': compact }]}>
   {
-    schedule.map((item) => {
+    items.map((item) => {
       const location = item.locationId ? byId.get(item.locationId) : undefined;
       return (
         <li class="timeline__item">
@@ -140,6 +144,31 @@ const byId = new Map(locations.map((loc) => [loc.id, loc]));
 
   .timeline__link {
     margin-top: 0.9rem;
+  }
+
+  /* Portada: hora y título con la misma letra y el mismo tamaño. */
+  .timeline--compact {
+    --type: clamp(1.25rem, 4.5vw, 1.625rem);
+  }
+
+  .timeline--compact .timeline__item {
+    padding-bottom: clamp(1.25rem, 4vw, 2rem);
+  }
+
+  .timeline--compact .timeline__time,
+  .timeline--compact .timeline__title {
+    font-family: var(--font-display);
+    font-size: var(--type);
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  /* Primera línea del título centrada con el marcador, igual que la hora. */
+  .timeline--compact .timeline__time,
+  .timeline--compact .timeline__body {
+    padding-top: calc((var(--marker) - 1.2 * var(--type)) / 2);
   }
 
   @media (min-width: 48em) {

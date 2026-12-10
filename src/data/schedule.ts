@@ -3,8 +3,9 @@ import type { IconName } from '@/components/icons';
 import type { LocationId } from './locations';
 
 /**
- * Horarios del gran día (versión de los novios, octubre de 2026). El orden es el
- * que se muestra. `time` puede ser una hora ("11:30") o un texto ("Después").
+ * Horarios del gran día. `schedule` es la versión detallada (página «El gran día»);
+ * `scheduleSummary`, el resumen de la portada (versión de los novios, diciembre de 2026).
+ * El orden es el que se muestra. `time` puede ser una hora ("11:30") o un texto ("Después").
  */
 export interface ScheduleItem {
   time: Localized;
@@ -28,12 +29,6 @@ export const schedule: ScheduleItem[] = [
       ca: 'Sortida dels busos des del Centro Botín',
       en: 'Buses leave from the Centro Botín',
       tr: 'Otobüsler Centro Botín’den kalkıyor',
-    },
-    text: {
-      es: 'Cuidado con la preboda, que nos conocemos…',
-      ca: 'Compte amb la preboda, que ens coneixem…',
-      en: 'Go easy at the pre-wedding party. We know you…',
-      tr: 'Düğün öncesi partide dikkat, sizi tanıyoruz…',
     },
     locationId: 'bus',
   },
@@ -88,5 +83,44 @@ export const schedule: ScheduleItem[] = [
       en: 'The buses back to Santander leave when it ends.',
       tr: 'Santander’a dönüş otobüsleri bitişte kalkıyor.',
     },
+  },
+];
+
+/** Resumen de la portada («Así será el 1 de mayo»): solo hora y qué pasa. */
+export const scheduleSummary: ScheduleItem[] = [
+  {
+    time: '11:30',
+    icon: 'bus',
+    title: {
+      es: 'Salida de buses desde el Centro Botín',
+      ca: 'Sortida dels busos des del Centro Botín',
+      en: 'Buses leave from the Centro Botín',
+      tr: 'Otobüsler Centro Botín’den kalkıyor',
+    },
+  },
+  {
+    time: '12:30',
+    icon: 'chapel',
+    title: {
+      es: 'Ceremonia en el Santuario de Nuestra Señora de Latas',
+      ca: 'Cerimònia al Santuario de Nuestra Señora de Latas',
+      en: 'Ceremony at the Santuario de Nuestra Señora de Latas',
+      tr: 'Santuario de Nuestra Señora de Latas’ta tören',
+    },
+  },
+  {
+    time: '14:00',
+    icon: 'cutlery',
+    title: {
+      es: 'Banquete y celebración en La Huerta de Cubas',
+      ca: 'Banquet i celebració a La Huerta de Cubas',
+      en: 'Banquet and celebration at La Huerta de Cubas',
+      tr: 'La Huerta de Cubas’ta yemek ve kutlama',
+    },
+  },
+  {
+    time: '23:30',
+    icon: 'bus',
+    title: { es: 'Vuelta a Santander', ca: 'Tornada a Santander', en: 'Back to Santander', tr: 'Santander’a dönüş' },
   },
 ];
