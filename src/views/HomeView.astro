@@ -2,7 +2,6 @@
 import { Image } from 'astro:assets';
 import Base from '@/layouts/Base.astro';
 import Countdown from '@/components/Countdown.astro';
-import GiftCard from '@/components/GiftCard.astro';
 import Icon from '@/components/Icon.astro';
 import SectionHead from '@/components/SectionHead.astro';
 import Timeline from '@/components/Timeline.astro';
@@ -13,6 +12,9 @@ import { heroAlt, heroImage, heroIsPlaceholder } from '@/data/gallery';
 
 const locale = getLocale(Astro.currentLocale);
 const t = getDictionary(locale);
+
+// «Si quieres tener un detalle… [El regalo].»: el texto entre corchetes es el enlace.
+const [giftBefore = '', giftLink = '', giftAfter = ''] = t.gift.homeLine.split(/\[|\]/);
 ---
 
 <Base page="home">
@@ -92,7 +94,7 @@ const t = getDictionary(locale);
         <a class="btn btn--accent btn--lg rsvp-box__btn" href={href(locale, 'rsvp')}>{t.common.rsvp}<Icon name="arrowRight" /></a>
         <Icon name="waves" class="rsvp-box__mark" />
       </div>
-      <GiftCard variant="line" class="home-gift" />
+      <p class="home-gift">{giftBefore}<a href={href(locale, 'gift')}>{giftLink}</a>{giftAfter}</p>
     </div>
   </section>
 </Base>
@@ -311,8 +313,16 @@ const t = getDictionary(locale);
     box-shadow: 0 10px 28px rgba(22, 35, 43, 0.25);
   }
 
-  :global(.home-gift) {
+  /* Discreta: pequeña, apagada y centrada bajo el recuadro de confirmar. */
+  .home-gift {
     margin-top: clamp(1.5rem, 4vw, 2.25rem);
+    font-size: 0.9375rem;
+    color: var(--stone);
+    text-align: center;
+  }
+
+  .home-gift a {
+    color: var(--ink-2);
   }
 
   .rsvp-box :global(.rsvp-box__mark) {

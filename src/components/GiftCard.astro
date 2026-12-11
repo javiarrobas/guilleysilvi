@@ -1,7 +1,6 @@
 ---
 /**
  * Bloque de regalo: el texto de los novios y el IBAN con botón de copiar.
- * `variant="line"`: una sola frase discreta con el IBAN (final de la portada).
  * Se muestra solo si siteConfig.giftIban tiene valor.
  */
 import { getDictionary, getLocale } from '@/i18n';
@@ -11,33 +10,16 @@ import Icon from './Icon.astro';
 interface Props {
   class?: string;
   id?: string;
-  variant?: 'card' | 'line';
 }
 
-const { class: className, id, variant = 'card' } = Astro.props;
+const { class: className, id } = Astro.props;
 const t = getDictionary(getLocale(Astro.currentLocale));
 const iban = siteConfig.giftIban.replace(/\s+/g, '');
 const pretty = iban.replace(/(.{4})/g, '$1 ').trim();
 ---
 
 {
-  iban && variant === 'line' && (
-    <p class:list={['gift-line', className]} id={id} data-gift data-copied={t.gift.copied} data-copy={t.gift.copy} data-fail={t.gift.copyFail}>
-      <span>{t.gift.homeLine}</span>
-      <span class="gift-line__row">
-        <span class="gift-line__iban tabular" data-gift-iban data-value={iban}>{pretty}</span>
-        <button class="gift__copy gift__copy--sm" type="button" data-gift-copy aria-label={t.gift.copy} title={t.gift.copy}>
-          <Icon name="copy" class="gift__icon gift__icon--copy" />
-          <Icon name="check" class="gift__icon gift__icon--check" />
-        </button>
-      </span>
-      <span class="gift__status gift-line__status small" role="status" aria-live="polite" data-gift-status></span>
-    </p>
-  )
-}
-
-{
-  iban && variant === 'card' && (
+  iban && (
     <div class:list={['gift', className]} id={id} data-gift data-copied={t.gift.copied} data-copy={t.gift.copy} data-fail={t.gift.copyFail}>
       <span class="gift__mark" aria-hidden="true"><Icon name="gift" /></span>
       <div class="gift__body">
@@ -163,50 +145,6 @@ const pretty = iban.replace(/(.{4})/g, '$1 ').trim();
   .gift__status {
     color: var(--sea-dark);
     font-weight: 500;
-  }
-
-  /* Variante discreta: una línea pequeña y apagada. */
-  .gift-line {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 0 0.5rem;
-    font-size: 0.875rem;
-    color: var(--stone);
-    text-align: center;
-  }
-
-  .gift-line__row {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.125rem;
-  }
-
-  .gift-line__iban {
-    color: var(--ink-2);
-    letter-spacing: 0.02em;
-    word-spacing: 0.15em;
-    white-space: nowrap;
-    user-select: all;
-    -webkit-user-select: all;
-  }
-
-  .gift__copy--sm {
-    width: 2rem;
-    height: 2rem;
-    color: var(--stone);
-  }
-
-  .gift__copy--sm .gift__icon {
-    width: 1rem;
-    height: 1rem;
-  }
-
-  .gift-line__status {
-    flex-basis: 100%;
-    min-height: 1.4em;
-    font-size: 0.8125rem;
   }
 
   @media (max-width: 26em) {

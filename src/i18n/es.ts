@@ -93,9 +93,9 @@ export const es = {
       text: 'Desde Santander centro, zona Centro Botín. A las 13:30, después de la misa, los autobuses siguen hasta La Huerta de Cubas.',
     },
     busBack: {
-      time: '00:00',
+      time: '23:30',
       title: 'Vuelta a Santander',
-      text: 'Al terminar la fiesta, desde La Huerta de Cubas hasta el mismo punto: Santander centro / Centro Botín.',
+      text: 'Desde La Huerta de Cubas hasta el mismo punto: Santander centro / Centro Botín.',
     },
     busNote: 'En el formulario de confirmación os preguntamos si usaréis el autobús de ida y el de vuelta, para ajustar las plazas.',
     locationsEyebrow: 'El mapa',
@@ -272,8 +272,8 @@ export const es = {
     eyebrow: 'Regalo',
     title: 'Un detalle',
     text: 'Nuestro mayor regalo es tu presencia. Sin embargo, si quieres tener un detalle con nosotros, puedes ayudarnos con el viaje de novios y nuestra nueva vida juntos.',
-    /** Frase discreta con el IBAN al final de la portada. */
-    homeLine: 'Si quieres tener un detalle con nosotros:',
+    /** Frase discreta al final de la portada; lo que va entre [ ] enlaza a la página del regalo. */
+    homeLine: 'Si quieres tener un detalle con nosotros, encontrarás todo en [El regalo].',
     copy: 'Copiar',
     copied: '¡Copiado!',
     copyFail: 'Mantén pulsado el número para copiarlo',

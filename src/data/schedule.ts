@@ -69,19 +69,14 @@ export const schedule: ScheduleItem[] = [
     title: { es: 'Baile, copas y fiesta', ca: 'Ball, copes i festa', en: 'Dancing, drinks and party', tr: 'Dans, içki ve parti' },
   },
   {
-    time: '00:00',
-    icon: 'moon',
-    title: {
-      es: 'Fin de barra libre y fiesta',
-      ca: 'Fi de barra lliure i festa',
-      en: 'Open bar closes, party ends',
-      tr: 'Açık bar kapanıyor, parti bitiyor',
-    },
+    time: '23:30',
+    icon: 'bus',
+    title: { es: 'Vuelta a Santander', ca: 'Tornada a Santander', en: 'Back to Santander', tr: 'Santander’a dönüş' },
     text: {
-      es: 'Los autobuses de vuelta a Santander salen al terminar.',
-      ca: 'Els autobusos de tornada a Santander surten en acabar.',
-      en: 'The buses back to Santander leave when it ends.',
-      tr: 'Santander’a dönüş otobüsleri bitişte kalkıyor.',
+      es: 'Los autobuses salen de La Huerta de Cubas hacia el Centro Botín.',
+      ca: 'Els autobusos surten de La Huerta de Cubas cap al Centro Botín.',
+      en: 'The buses leave La Huerta de Cubas for the Centro Botín.',
+      tr: 'Otobüsler La Huerta de Cubas’tan Centro Botín’e hareket ediyor.',
     },
   },
 ];

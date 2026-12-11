@@ -73,7 +73,7 @@ export const locations: Location[] = [
     lat: 43.4602,
     lng: -3.8043,
     mapsUrl: googleMapsSearchUrl('Centro Botín, Muelle de Albareda, Santander'),
-    time: '11:30 · 00:00',
+    time: '11:30 · 23:30',
     description: {
       es: 'Punto de salida y llegada de los autobuses, en Santander centro, junto a los Jardines de Pereda. Confirmaremos el punto exacto de parada más adelante.',
       ca: "Punt de sortida i arribada dels autobusos, a Santander centre, al costat dels Jardines de Pereda. Confirmarem el punt exacte de parada més endavant.",

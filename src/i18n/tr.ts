@@ -93,9 +93,9 @@ export const tr: Dictionary = {
       text: "Santander merkezden, Centro Botín bölgesinden. Saat 13:30'da, törenden sonra, otobüsler La Huerta de Cubas'a devam ediyor.",
     },
     busBack: {
-      time: '00:00',
+      time: '23:30',
       title: "Santander'a dönüş",
-      text: "Parti bitince, La Huerta de Cubas'tan aynı noktaya: Santander merkez / Centro Botín.",
+      text: "La Huerta de Cubas'tan aynı noktaya: Santander merkez / Centro Botín.",
     },
     busNote:
       'Katılım formunda gidiş ve dönüş otobüsünü kullanıp kullanmayacağınızı soruyoruz, koltuk sayısını ona göre ayarlamak için.',
@@ -273,8 +273,8 @@ export const tr: Dictionary = {
     eyebrow: 'Hediye',
     title: 'Bir jest',
     text: 'Bizim için en büyük hediye sizin varlığınız. Yine de bize bir jest yapmak isterseniz, balayımıza ve birlikte başlayacağımız yeni hayatımıza katkıda bulunabilirsiniz.',
-    /** Frase discreta con el IBAN al final de la portada. */
-    homeLine: 'Bize bir jest yapmak isterseniz:',
+    /** Frase discreta al final de la portada; lo que va entre [ ] enlaza a la página del regalo. */
+    homeLine: 'Bize bir jest yapmak isterseniz, her şeyi [Hediye] sayfasında bulabilirsiniz.',
     copy: 'Kopyala',
     copied: 'Kopyalandı!',
     copyFail: 'Kopyalamak için numaraya basılı tutun',

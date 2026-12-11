@@ -134,8 +134,11 @@ test('portada: nombres, fecha y foto en la primera pantalla; confirmar y juego j
   await expect(page.locator('.day .timeline__item')).toHaveCount(4);
   await expect(page.locator('.day .timeline__time')).toHaveText(['11:30', '12:30', '14:00', '23:30']);
   await expect(page.locator('.day')).not.toContainText('preboda');
-  // El IBAN, discreto, al final de la portada
-  await expect(page.locator('.home-gift [data-gift-iban]')).toHaveText('ES97 1583 0001 1491 9982 0937');
+  // Al final de la portada, discreto: enlace a la página del regalo (sin el IBAN)
+  const giftLine = page.locator('.home-gift');
+  await expect(giftLine).toHaveText('Si quieres tener un detalle con nosotros, encontrarás todo en El regalo.');
+  await expect(giftLine.getByRole('link', { name: 'El regalo' })).toHaveAttribute('href', '/regalo/');
+  await expect(giftLine).not.toContainText('ES97');
   // Recuadro propio y destacado para confirmar, al final de la portada
   const box = page.locator('[data-home-rsvp]');
   await expect(box).toHaveCount(1);
@@ -362,4 +365,19 @@ test('idiomas: hreflang en todas las versiones', async ({ page }) => {
   await expect(page.locator('link[hreflang="ca"]')).toHaveAttribute('href', /\/ca\/transport\/$/);
   await expect(page.locator('link[hreflang="en"]')).toHaveAttribute('href', /\/en\/getting-there\/$/);
   await expect(page.locator('link[hreflang="tr"]')).toHaveAttribute('href', /\/tr\/ulasim\/$/);
+});
+
+test('vuelta a Santander a las 23:30 en toda la web; ningún 00:00', async ({ page }) => {
+  await page.goto('/el-gran-dia/');
+  await expect(page.locator('.timeline__item').last()).toContainText('23:30');
+  await expect(page.locator('.timeline__item').last()).toContainText('Vuelta a Santander');
+  for (const path of ['/', '/el-gran-dia/', '/transporte/', '/preguntas/']) {
+    await page.goto(path);
+    await expect(page.locator('main'), path).not.toContainText('00:00');
+  }
+  await page.goto('/transporte/');
+  await expect(page.locator('.bus').last()).toContainText('23:30');
+  await page.goto('/preguntas/');
+  await page.locator('#autobuses summary').click();
+  await expect(page.locator('#autobuses')).toContainText('A las 23:30 os devuelven al mismo punto.');
 });

@@ -93,9 +93,9 @@ export const en: Dictionary = {
       text: 'From central Santander, by the Centro Botín. At 13:30, after the ceremony, the buses continue to La Huerta de Cubas.',
     },
     busBack: {
-      time: '00:00',
+      time: '23:30',
       title: 'Back to Santander',
-      text: 'When the party ends, from La Huerta de Cubas back to the same spot: central Santander / Centro Botín.',
+      text: 'From La Huerta de Cubas back to the same spot: central Santander / Centro Botín.',
     },
     busNote: 'In the RSVP form we ask whether you will use the bus out and the bus back, so we can book the right number of seats.',
     locationsEyebrow: 'The map',
@@ -272,8 +272,8 @@ export const en: Dictionary = {
     eyebrow: 'Gifts',
     title: 'A gift',
     text: 'Having you with us is the greatest gift. But if you would like to give us something, you can help us with our honeymoon and our new life together.',
-    /** Frase discreta con el IBAN al final de la portada. */
-    homeLine: 'If you would like to give us a gift:',
+    /** Frase discreta al final de la portada; lo que va entre [ ] enlaza a la página del regalo. */
+    homeLine: 'If you would like to give us a gift, you will find everything on the [gift page].',
     copy: 'Copy',
     copied: 'Copied!',
     copyFail: 'Press and hold the number to copy it',

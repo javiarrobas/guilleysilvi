@@ -93,9 +93,9 @@ export const ca: Dictionary = {
       text: 'Des de Santander centre, zona Centro Botín. A les 13:30, després de la missa, els autobusos segueixen fins a La Huerta de Cubas.',
     },
     busBack: {
-      time: '00:00',
+      time: '23:30',
       title: 'Tornada a Santander',
-      text: 'En acabar la festa, des de La Huerta de Cubas fins al mateix punt: Santander centre / Centro Botín.',
+      text: 'Des de La Huerta de Cubas fins al mateix punt: Santander centre / Centro Botín.',
     },
     busNote: "Al formulari de confirmació us preguntem si fareu servir l'autobús d'anada i el de tornada, per ajustar les places.",
     locationsEyebrow: 'El mapa',
@@ -272,8 +272,8 @@ export const ca: Dictionary = {
     eyebrow: 'Regal',
     title: 'Un detall',
     text: 'El nostre millor regal és la teva presència. Tot i així, si vols tenir un detall amb nosaltres, pots ajudar-nos amb el viatge de noces i la nostra nova vida junts.',
-    /** Frase discreta con el IBAN al final de la portada. */
-    homeLine: 'Si vols tenir un detall amb nosaltres:',
+    /** Frase discreta al final de la portada; lo que va entre [ ] enlaza a la página del regalo. */
+    homeLine: 'Si vols tenir un detall amb nosaltres, ho trobaràs tot a [El regal].',
     copy: 'Copiar',
     copied: 'Copiat!',
     copyFail: 'Mantén premut el número per copiar-lo',
