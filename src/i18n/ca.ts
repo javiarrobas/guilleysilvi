@@ -11,7 +11,6 @@ export const ca: Dictionary = {
   meta: {
     siteName: 'Silvia & Guille',
     homeTitle: 'Silvia & Guille · 1 de maig de 2027 · Santander',
-    description: "Ens n'anem a Santander! La Silvia i el Guille es casen l'1 de maig de 2027. Horaris, com arribar-hi, allotjament, el nostre Santander, el joc i confirmació d'assistència.",
   },
   common: {
     soon: 'Properament',

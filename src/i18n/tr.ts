@@ -11,7 +11,6 @@ export const tr: Dictionary = {
   meta: {
     siteName: 'Silvia & Guille',
     homeTitle: 'Silvia & Guille · 1 Mayıs 2027 · Santander',
-    description: "Santander'a gidiyoruz! Silvia ve Guille 1 Mayıs 2027'de evleniyor. Program, ulaşım, konaklama, bizim Santander'imiz, oyun ve katılım bildirimi.",
   },
   common: {
     soon: 'Çok yakında',

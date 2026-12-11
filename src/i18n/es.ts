@@ -11,7 +11,6 @@ export const es = {
   meta: {
     siteName: 'Silvia & Guille',
     homeTitle: 'Silvia & Guille · 1 de mayo de 2027 · Santander',
-    description: '¡Nos vamos a Santander! Silvia y Guille se casan el 1 de mayo de 2027. Horarios, cómo llegar, alojamiento, nuestro Santander, el juego y confirmación de asistencia.',
   },
   common: {
     soon: 'Próximamente',

@@ -147,6 +147,15 @@ test('portada: nombres, fecha y foto en la primera pantalla; confirmar y juego j
   await expect(page).toHaveURL(/\/confirmar\/$/);
 });
 
+test('vista previa al compartir: título corto y sin párrafo de descripción', async ({ page }) => {
+  const og = (p: string) => page.locator(`meta[property="og:${p}"]`);
+  await page.goto('/');
+  await expect(og('title')).toHaveAttribute('content', 'Silvia & Guille');
+  await expect(page.locator('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]')).toHaveCount(0);
+  await page.goto('/confirmar/');
+  await expect(og('title')).toHaveAttribute('content', /· Silvia & Guille$/);
+});
+
 test('cabecera: los cuatro idiomas abreviados, visibles en todas las pantallas', async ({ page }) => {
   await page.goto('/');
   const codes = page.locator('.site-header .lang--codes .lang__link');

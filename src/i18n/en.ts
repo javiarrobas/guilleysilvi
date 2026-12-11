@@ -11,7 +11,6 @@ export const en: Dictionary = {
   meta: {
     siteName: 'Silvia & Guille',
     homeTitle: 'Silvia & Guille · 1 May 2027 · Santander',
-    description: "We're off to Santander! Silvia and Guille are getting married on 1 May 2027. Schedule, getting there, where to stay, our Santander, the quiz and RSVP.",
   },
   common: {
     soon: 'Coming soon',
