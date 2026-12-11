@@ -273,7 +273,7 @@ export const en: Dictionary = {
     title: 'A gift',
     text: 'Having you with us is the greatest gift. But if you would like to give us something, you can help us with our honeymoon and our new life together.',
     /** Frase discreta al final de la portada; lo que va entre [ ] enlaza a la página del regalo. */
-    homeLine: 'If you would like to give us a gift, you will find everything on the [gift page].',
+    homeLine: 'If you would like to give us a gift, you will find everything [here].',
     copy: 'Copy',
     copied: 'Copied!',
     copyFail: 'Press and hold the number to copy it',

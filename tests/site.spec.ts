@@ -136,8 +136,8 @@ test('portada: nombres, fecha y foto en la primera pantalla; confirmar y juego j
   await expect(page.locator('.day')).not.toContainText('preboda');
   // Al final de la portada, discreto: enlace a la página del regalo (sin el IBAN)
   const giftLine = page.locator('.home-gift');
-  await expect(giftLine).toHaveText('Si quieres tener un detalle con nosotros, encontrarás todo en El regalo.');
-  await expect(giftLine.getByRole('link', { name: 'El regalo' })).toHaveAttribute('href', '/regalo/');
+  await expect(giftLine).toHaveText('Si quieres tener un detalle con nosotros, encontrarás todo aquí.');
+  await expect(giftLine.getByRole('link', { name: 'aquí' })).toHaveAttribute('href', '/regalo/');
   await expect(giftLine).not.toContainText('ES97');
   // Recuadro propio y destacado para confirmar, al final de la portada
   const box = page.locator('[data-home-rsvp]');

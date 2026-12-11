@@ -273,7 +273,7 @@ export const ca: Dictionary = {
     title: 'Un detall',
     text: 'El nostre millor regal és la teva presència. Tot i així, si vols tenir un detall amb nosaltres, pots ajudar-nos amb el viatge de noces i la nostra nova vida junts.',
     /** Frase discreta al final de la portada; lo que va entre [ ] enlaza a la página del regalo. */
-    homeLine: 'Si vols tenir un detall amb nosaltres, ho trobaràs tot a [El regal].',
+    homeLine: 'Si vols tenir un detall amb nosaltres, ho trobaràs tot [aquí].',
     copy: 'Copiar',
     copied: 'Copiat!',
     copyFail: 'Mantén premut el número per copiar-lo',

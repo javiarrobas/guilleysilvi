@@ -274,7 +274,7 @@ export const tr: Dictionary = {
     title: 'Bir jest',
     text: 'Bizim için en büyük hediye sizin varlığınız. Yine de bize bir jest yapmak isterseniz, balayımıza ve birlikte başlayacağımız yeni hayatımıza katkıda bulunabilirsiniz.',
     /** Frase discreta al final de la portada; lo que va entre [ ] enlaza a la página del regalo. */
-    homeLine: 'Bize bir jest yapmak isterseniz, her şeyi [Hediye] sayfasında bulabilirsiniz.',
+    homeLine: 'Bize bir jest yapmak isterseniz, her şeyi [burada] bulabilirsiniz.',
     copy: 'Kopyala',
     copied: 'Kopyalandı!',
     copyFail: 'Kopyalamak için numaraya basılı tutun',

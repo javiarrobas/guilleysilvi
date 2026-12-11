@@ -273,7 +273,7 @@ export const es = {
     title: 'Un detalle',
     text: 'Nuestro mayor regalo es tu presencia. Sin embargo, si quieres tener un detalle con nosotros, puedes ayudarnos con el viaje de novios y nuestra nueva vida juntos.',
     /** Frase discreta al final de la portada; lo que va entre [ ] enlaza a la página del regalo. */
-    homeLine: 'Si quieres tener un detalle con nosotros, encontrarás todo en [El regalo].',
+    homeLine: 'Si quieres tener un detalle con nosotros, encontrarás todo [aquí].',
     copy: 'Copiar',
     copied: '¡Copiado!',
     copyFail: 'Mantén pulsado el número para copiarlo',
