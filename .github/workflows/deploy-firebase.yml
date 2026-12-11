@@ -4,7 +4,7 @@
 # variables → Actions → Variables), que salen de `infra/tf output` en youwebit-platform:
 #   GCP_WORKLOAD_IDENTITY_PROVIDER   ← output workload_identity_provider
 #   GCP_DEPLOY_SERVICE_ACCOUNT       ← output sites.guilleysilvi.deploy_service_account
-#   SITE_URL (opcional)              ← https://guilleysilvi.web.app o el dominio definitivo
+#   SITE_URL (opcional)              ← solo si cambia el dominio (por defecto https://silviayguille.com)
 # Sin claves ni secretos: el token OIDC del workflow se cambia por una credencial
 # temporal, y solo este repositorio puede usar esa cuenta de servicio.
 name: Deploy to Firebase Hosting
@@ -39,7 +39,7 @@ jobs:
       # En Firebase Hosting la web vive en la raíz: sin prefijo /guilleysilvi.
       - run: npm run build
         env:
-          SITE_URL: ${{ vars.SITE_URL || 'https://guilleysilvi.web.app' }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://silviayguille.com' }}
           BASE_PATH: /
 
       - uses: google-github-actions/auth@v2

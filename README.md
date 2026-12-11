@@ -15,7 +15,7 @@ Web de la boda. Estática, muy ligera y pensada para móvil (la mayoría de invi
 la abrirán desde WhatsApp). Hecha con [Astro](https://astro.build) y publicada en
 Firebase Hosting.
 
-- **Producción:** https://guilleysilvi.web.app (hasta que haya dominio propio)
+- **Producción:** https://silviayguille.com (dominio de los novios, en GoDaddy). Las direcciones de Firebase, https://guilleysilvi.web.app y .firebaseapp.com, llevan allí a la misma página.
 - **Idiomas:** castellano (por defecto), catalán en `/ca/`, inglés en `/en/` y turco en `/tr/` (ver [Idiomas](#idiomas)).
 
 ## Requisitos
@@ -186,11 +186,14 @@ plataforma:
 | --- | --- |
 | `GCP_WORKLOAD_IDENTITY_PROVIDER` | output `workload_identity_provider` |
 | `GCP_DEPLOY_SERVICE_ACCOUNT` | output `sites.guilleysilvi.deploy_service_account` |
-| `SITE_URL` (opcional) | `https://guilleysilvi.web.app` o el dominio definitivo |
+| `SITE_URL` (opcional) | solo si cambia el dominio; por defecto `https://silviayguille.com` |
 
-URL pública: `https://guilleysilvi.web.app`. El subdominio `guilleysilvi.youwebit.com` y,
-más adelante, el dominio propio de la boda se conectan desde la plataforma (`custom_domain`),
-sin tocar nada aquí salvo `SITE_URL`.
+URL pública: `https://silviayguille.com` (y `www.`, que redirige). El dominio se conecta desde la
+plataforma (`domain` + `custom_domain` de `guilleysilvi` en `infra/platform/variables.tf`); sus
+registros DNS se meten a mano en GoDaddy (`infra/tf output -json custom_domain_dns`). La web
+manda a quien entre por `guilleysilvi.web.app` al dominio (`primaryHost` en `src/site.config.ts`).
+El id del sitio sigue siendo `guilleysilvi`: de él cuelgan las respuestas, el juego y el enlace
+de exportación, así que no se cambia.
 
 GitHub Pages ya no se usa (su workflow se retiró en octubre de 2026; GitHub Pages no permite
 alojar webs de un servicio comercial). Si el repositorio aún tiene Pages activo, desactívalo en

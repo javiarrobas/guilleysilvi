@@ -17,6 +17,13 @@ export const siteConfig = {
   city: 'Santander',
 
   /**
+   * Dominio de la web. Quien entre por las direcciones de Firebase
+   * (guilleysilvi.web.app, guilleysilvi.firebaseapp.com) acaba aquí, en la misma página:
+   * los enlaces antiguos que ya circulan por WhatsApp siguen funcionando.
+   */
+  primaryHost: 'silviayguille.com',
+
+  /**
    * Identificador de esta web en la plataforma Youwebit (proyecto Firebase
    * youwebit-platform). Las respuestas se guardan en sites/<siteId>/rsvps.
    */

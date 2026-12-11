@@ -6,7 +6,7 @@ import { defineConfig } from 'astro/config';
  * SITE_URL es la URL pública (vistas previas, canonical); BASE_PATH solo se usaría si
  * la web viviera en una subcarpeta. En local no hace falta definir nada.
  */
-const site = process.env.SITE_URL || 'https://guilleysilvi.web.app';
+const site = process.env.SITE_URL || 'https://silviayguille.com';
 const base = process.env.BASE_PATH || '/';
 
 export default defineConfig({

@@ -45,6 +45,12 @@ const ogLocale = { es: 'es_ES', ca: 'ca_ES', en: 'en_GB', tr: 'tr_TR' }[locale];
     <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
     <meta name="theme-color" content="#faf6ef" />
     <meta name="generator" content={Astro.generator} />
+    <!-- Las direcciones de Firebase llevan al dominio de la web, a la misma página (ver siteConfig.primaryHost). -->
+    <script is:inline define:vars={{ primaryHost: siteConfig.primaryHost }}>
+      if (primaryHost && /\.(web\.app|firebaseapp\.com)$/.test(location.hostname)) {
+        location.replace('https://' + primaryHost + location.pathname + location.search + location.hash);
+      }
+    </script>
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={t.meta.siteName} />
